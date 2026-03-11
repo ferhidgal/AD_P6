@@ -37,12 +37,12 @@ public class MongoEj3
 				)
 		);
 		
-		// MOSTRAR RESULTADOS ACTUALIZADOS	
+		// Mostrar resultados actualizados
 		System.out.println("SOCIOS ACTUALIZADOS\n");
 		
 		FindIterable<Document> busqueda = socios.find(eq("actividades", "Yoga"));
 		
-		// Convertir FindIterable a lista para usar for con índice
+		// Convertir FindIterable a lista para usar for con índice.
 		List<Document> listaSocios = new ArrayList<>();
 		busqueda.into(listaSocios);
 		

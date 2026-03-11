@@ -25,20 +25,19 @@ public class SocioPrueba {
 		// Colección
 		MongoCollection<Document> socios = database.getCollection("socios");
 		
-		// INSERTAR SOCIO DE PRUEBA
+		// Inserción de Socio de Prueba.
 		socios.insertOne(Document.parse(
 		"{Nombre: 'Socio de Prueba', Edad: 25, Cuota_pagada: false, Id_socio: 'TEST01', " +
 		"contacto: {telefono: '600000000', tipo: 'movil'}, " +
 		"actividades: ['Yoga']}"));
 		
-		// BUSCAR SOLO EL SOCIO DE PRUEBA
+		// Mostrar = Socio de Prueba.
 		FindIterable<Document> busqueda = socios.find(eq("Nombre", "Socio de Prueba"));
 		
 		// Convertir FindIterable a lista para usar for con índice
 		List<Document> listaSocio = new ArrayList<>();
 		busqueda.into(listaSocio);
 		
-		// MOSTRAR SOLO ESTE SOCIO
 		for(int i = 0; i < listaSocio.size(); i++) {
 			Document socio = listaSocio.get(i);
 			

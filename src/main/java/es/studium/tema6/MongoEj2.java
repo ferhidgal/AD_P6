@@ -26,7 +26,7 @@ public class MongoEj2
 		// Colección socios
 		MongoCollection<Document> socios = database.getCollection("socios");
 		
-		// LISTAR TODOS LOS SOCIOS
+		// Listar todos los socios
 		System.out.println("LISTADO COMPLETO DE SOCIOS\n");
 		FindIterable<Document> busquedaTotal = socios.find();
 		
@@ -40,7 +40,7 @@ public class MongoEj2
 			mostrarSocio(socio);
 		}
 		
-		// CUOTA_PAGADA = FALSE Y EDAD < 30		
+		// Listar socios con cuota no paga y < 30 años.	
 		System.out.println("\nSOCIOS CON CUOTA NO PAGADA Y EDAD MENOR A 30\n");
 		FindIterable<Document> busquedaCondicion = socios.find(
 				and(
@@ -49,6 +49,7 @@ public class MongoEj2
 				   )
 				);
 		
+		// Convertir FindIterable a lista para usar for con índice
 		List<Document> listaCondicion = new ArrayList<>();
 		busquedaCondicion.into(listaCondicion);
 		
@@ -58,12 +59,13 @@ public class MongoEj2
 			mostrarSocio(socio);
 		}
 		
-		// CONTACTO TIPO "FIJO"
+		// Listar socios con contacto tipo fijo.
 		System.out.println("\nSOCIOS CON TELEFONO FIJO\n");
 		FindIterable<Document> busquedaTelefono = socios.find(
 				eq("contacto.tipo", "fijo")
 				);
 		
+		// Convertir FindIterable a lista para usar for con índice
 		List<Document> listaTelefono = new ArrayList<>();
 		busquedaTelefono.into(listaTelefono);
 		

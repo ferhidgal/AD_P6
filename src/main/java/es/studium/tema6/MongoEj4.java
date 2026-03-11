@@ -22,10 +22,10 @@ public class MongoEj4
 		// Colección
 		MongoCollection<Document> socios = database.getCollection("socios");
 		
-		// BORRAR SOCIO PRUEBA
+		// Borrado = Socio de Prueba
 		socios.deleteOne(eq("Nombre", "Socio de Prueba"));
 		
-		// BORRAR SOCIOS CON MÁS DE 70 AÑOS		
+		// Borrado de socios > 70 años.
 		socios.deleteMany(gt("Edad", 70));
 		
 		System.out.println("Borrados realizados correctamente.");

@@ -64,7 +64,7 @@ public class MongoEj1
 		"actividades: ['Yoga', 'Pesas']}"));
 		
 		
-		//MOSTRAR TODOS LOS SOCIOS 
+		// Mostrar todos los socios. 
 		FindIterable<Document> busquedaTotal = socios.find();
 		
 		// Convertir FindIterable a lista

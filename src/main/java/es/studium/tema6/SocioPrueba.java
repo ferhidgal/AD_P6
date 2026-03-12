@@ -16,7 +16,7 @@ public class SocioPrueba {
 	
 	public static void main(String[] args)
 	{
-		// Conexión con MongoDB
+		// Conexión con MongoDB.
 		MongoClient conexion = MongoClients.create("mongodb://localhost:27017");
 		
 		// Base de datos

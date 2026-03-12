@@ -49,7 +49,7 @@ public class MongoEj2
 				   )
 				);
 		
-		// Convertir FindIterable a lista para usar for con índice
+		// Convertir FindIterable a lista para usar for con índice.
 		List<Document> listaCondicion = new ArrayList<>();
 		busquedaCondicion.into(listaCondicion);
 		

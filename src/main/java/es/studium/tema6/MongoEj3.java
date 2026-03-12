@@ -37,7 +37,7 @@ public class MongoEj3
 				)
 		);
 		
-		// Mostrar resultados actualizados
+		// Mostrar resultados actualizados.
 		System.out.println("SOCIOS ACTUALIZADOS\n");
 		
 		FindIterable<Document> busqueda = socios.find(eq("actividades", "Yoga"));

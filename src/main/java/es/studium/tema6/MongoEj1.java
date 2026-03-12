@@ -25,7 +25,7 @@ public class MongoEj1
 		// Colección socios
 		MongoCollection<Document> socios = database.getCollection("socios");
 		
-		//INSERCIÓN DE SOCIOS
+		//INSERCIÓN DE SOCIOS.
 		
 		// Socio 1
 		socios.insertOne(Document.parse(
